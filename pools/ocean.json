@@ -1,7 +1,9 @@
 {
   "id": 145,
   "name": "Ocean.xyz",
-  "addresses": [],
+  "addresses": [
+    "37dvwZZoT3D7RXpTCpN2yKzMmNs2i2Fd1n"
+  ],
   "tags": [
     "OCEAN.XYZ"
   ],
