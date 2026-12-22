@@ -260,6 +260,10 @@
       "name": "Tricky's BTC Pool",
       "link": "https://pool.wemine.uk"
     },
+    "1AfCc4F9c4VTYSE31PUe2kUEKs6ZxiDjxm": {
+      "name": "F2Pool",
+      "link": "https://www.f2pool.com"
+    },
     "1AfPSq5ZbqBaxU5QAayLQJMcXV8HZt92eq": {
       "name": "Mining-Dutch",
       "link": "https://www.mining-dutch.nl/"
@@ -624,6 +628,10 @@
       "name": "Terra Pool",
       "link": "https://terrapool.io"
     },
+    "32i1m6gNcSHwiPX9nfTNXVjme9j5DU8y5g": {
+      "name": "MARA Pool",
+      "link": "https://www.mara.com/"
+    },
     "33SAB6pzbhEGPbfY6NVgRDV7jVfspZ3A3Z": {
       "name": "Carbon Negative (unidentified)",
       "link": "https://github.com/bitcoin-data/mining-pools/issues/48"
@@ -764,7 +772,23 @@
       "name": "Rawpool",
       "link": "https://www.rawpool.com"
     },
+    "3QmwRxUVQSobeKnNWSjtYmRbU2uxYQzRrG": {
+      "name": "WhitePool",
+      "link": ""
+    },
     "3Qqp7LwxmSjPwRaKkDToysJsM3xA4ThqFk": {
+      "name": "Terra Pool",
+      "link": "https://terrapool.io"
+    },
+    "bc1p8k4v4xuz55dv49svzjg43qjxq2whur7ync9tm0xgl5t4wjl9ca9snxgmlt": {
+      "name": "Foundry USA",
+      "link": "https://foundrydigital.com"
+    },
+    "bc1q28d6w54p3xc03a2j5ppmkua09akep9vtke20ny": {
+      "name": "NiceHash",
+      "link": "https://nicehash.com"
+    },
+    "bc1q39dled8an7enuxtmjql3pk7ny8kzvsxhd924sl": {
       "name": "Terra Pool",
       "link": "https://terrapool.io"
     },
@@ -775,6 +799,10 @@
     "bc1q7wedv4zdu5smt3shljpu5mgns48jn299mukymc": {
       "name": "F2Pool",
       "link": "https://www.f2pool.com"
+    },
+    "bc1q85z0lxe86pkcg2fmppfnykat2375s0pnxjx9sc": {
+      "name": "NiceHash",
+      "link": "https://nicehash.com"
     },
     "bc1qf274x7penhcd8hsv3jcmwa5xxzjl2a6pa9pxwm": {
       "name": "F2Pool",
@@ -787,6 +815,10 @@
     "bc1qrm09asqsxh2l7pjxjlltm53tx689dp2amzupzq": {
       "name": "CleanIncentive",
       "link": "cleanincentive.com"
+    },
+    "bc1qtm7ye0wm085hhv88japwkalmwkt3amec5z9c7a3unv05tfg6y2pstr3xfz": {
+      "name": "Foundry USA",
+      "link": "https://foundrydigital.com"
     },
     "bc1qvfzssz36y4gxcg9gh234rzem9k0vrdlx4kq5sg": {
       "name": "NiceHash",
@@ -803,6 +835,10 @@
     "bc1qx9t2l3pyny2spqpqlye8svce70nppwtaxwdrp4": {
       "name": "Binance Pool",
       "link": "https://pool.binance.com"
+    },
+    "bc1qxhmdufsvnuaaaer4ynz88fspdsxq2h9e9cetdj": {
+      "name": "Foundry USA",
+      "link": "https://foundrydigital.com"
     }
   },
   "coinbase_tags": {
@@ -989,6 +1025,10 @@
     "/Nexious/": {
       "name": "Nexious",
       "link": "https://nexious.com"
+    },
+    "/NiceHash EasyMining/": {
+      "name": "NiceHash",
+      "link": "https://nicehash.com"
     },
     "/NiceHash/": {
       "name": "NiceHash",
@@ -1302,6 +1342,10 @@
       "name": "AntPool",
       "link": "https://www.antpool.com"
     },
+    "Mined by Luxor": {
+      "name": "Luxor",
+      "link": "https://luxor.tech/mining"
+    },
     "Mined by MultiCoin.co": {
       "name": "MultiCoin.co",
       "link": "https://multicoin.co"
@@ -1333,6 +1377,10 @@
     "SpiderPool": {
       "name": "SpiderPool",
       "link": "https://www.spiderpool.com"
+    },
+    "Sv2/MARA": {
+      "name": "MARA Pool",
+      "link": "https://www.mara.com/"
     },
     "TBDice": {
       "name": "TBDice",
