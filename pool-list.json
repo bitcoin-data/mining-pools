@@ -1673,5 +1673,164 @@
     ],
     "tags": [],
     "link": "https://github.com/bitcoin-data/mining-pools/issues/119"
+  },
+  {
+    "id": 156,
+    "name": "Phoenix",
+    "addresses": [],
+    "tags": [
+      "/Phoenix/"
+    ],
+    "link": "https://phoenixpool.com"
+  },
+  {
+    "id": 157,
+    "name": "Neopool",
+    "addresses": [
+      "1HCAb2h89bUinm6QZrAPpfbk4ySBrT2V4w"
+    ],
+    "tags": [
+      "/Neopool/"
+    ],
+    "link": "https://neopool.com/"
+  },
+  {
+    "id": 158,
+    "name": "RedRock Pool",
+    "addresses": [
+      "3554kSaWNnP3B49Xyybert7gmxq2YSnfnx"
+    ],
+    "tags": [
+      "RedRock"
+    ],
+    "link": "https://redrock.pro/"
+  },
+  {
+    "id": 159,
+    "name": "Est3lar",
+    "addresses": [
+      "34qGNFx6uQv6SzjYPbYVWtjvuy5DSGugt8"
+    ],
+    "tags": [
+      "Est3lar"
+    ],
+    "link": "https://est3lar.io"
+  },
+  {
+    "id": 160,
+    "name": "SoloPool.com",
+    "addresses": [
+      "bc1qreaftg3lr53nv84dnxhcvchmswevzlp9tdj2jd"
+    ],
+    "tags": [
+      "/Mined @ SoloPool.Com/"
+    ],
+    "link": "https://solopool.com"
+  },
+  {
+    "id": 161,
+    "name": "Zulupool",
+    "addresses": [
+      "1ZULUPooLEQfkrTgynLV4uHyMgQYx71ip"
+    ],
+    "tags": [
+      "ZULUPooL"
+    ],
+    "link": "https://beta.zulupool.com/"
+  },
+  {
+    "id": 162,
+    "name": "FutureBit Apollo Solo",
+    "addresses": [],
+    "tags": [
+      "Apollo",
+      "FutureBit",
+      "/mined by a Solo FutureBit Apollo/"
+    ],
+    "link": "https://www.futurebit.io"
+  },
+  {
+    "id": 163,
+    "name": "Public Pool",
+    "addresses": [],
+    "tags": [
+      "Public-Pool",
+      "Public Pool on Umbrel"
+    ],
+    "link": "https://web.public-pool.io/"
+  },
+  {
+    "id": 164,
+    "name": "Parasite",
+    "addresses": [],
+    "tags": [
+      "parasite"
+    ],
+    "link": "https://parasite.space"
+  },
+  {
+    "id": 165,
+    "name": "Braiins Solo",
+    "addresses": [],
+    "tags": [
+      "/braiinssolo/"
+    ],
+    "link": "https://solo.braiins.com"
+  },
+  {
+    "id": 166,
+    "name": "Noderunners",
+    "addresses": [],
+    "tags": [
+      "/Noderunners/"
+    ],
+    "link": "https://pool.noderunners.network"
+  },
+  {
+    "id": 167,
+    "name": "DMND",
+    "addresses": [],
+    "tags": [
+      "/DMND/"
+    ],
+    "link": "https://www.dmnd.work/"
+  },
+  {
+    "id": 168,
+    "name": "2Miners",
+    "addresses": [],
+    "tags": [
+      "2Miners"
+    ],
+    "link": "https://2miners.com"
+  },
+  {
+    "id": 169,
+    "name": "LetsMine.it",
+    "addresses": [],
+    "tags": [
+      "/letsmine.it/"
+    ],
+    "link": "https://letsmine.it/"
+  },
+  {
+    "id": 174,
+    "name": "LSoftware DMCC",
+    "addresses": [
+      "188KSFkdzuZmDhTUXBBAeYSvUU9nuPgKmq"
+    ],
+    "tags": [
+      "LSoftware DMCC"
+    ],
+    "link": ""
+  },
+  {
+    "id": 175,
+    "name": "p2p-spb.xyz",
+    "addresses": [],
+    "tags": [
+      "p2p-spb.xyz"
+    ],
+    "link": "https://p2p-spb.xyz"
   }
 ]

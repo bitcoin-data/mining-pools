@@ -176,6 +176,10 @@
       "name": "Poolin",
       "link": "https://www.poolin.com"
     },
+    "188KSFkdzuZmDhTUXBBAeYSvUU9nuPgKmq": {
+      "name": "LSoftware DMCC",
+      "link": ""
+    },
     "18EPLvrs2UE11kWBB3ABS7Crwj5tTBYPoa": {
       "name": "GoGreenLight",
       "link": "https://www.gogreenlight.se"
@@ -452,6 +456,10 @@
       "name": "AntPool",
       "link": "https://www.antpool.com"
     },
+    "1HCAb2h89bUinm6QZrAPpfbk4ySBrT2V4w": {
+      "name": "Neopool",
+      "link": "https://neopool.com/"
+    },
     "1Hk9gD8xMo2XBUhE73y5zXEM8xqgffTB5f": {
       "name": "8baochi",
       "link": "https://8baochi.com"
@@ -608,6 +616,10 @@
       "name": "AntPool",
       "link": "https://www.antpool.com"
     },
+    "1ZULUPooLEQfkrTgynLV4uHyMgQYx71ip": {
+      "name": "Zulupool",
+      "link": "https://beta.zulupool.com/"
+    },
     "1jKSjMLnDNup6NPgCjveeP9tUn4YpT94Y": {
       "name": "BTCMP",
       "link": "https://www.btcmp.com"
@@ -648,9 +660,17 @@
       "name": "Lubian.com",
       "link": "https://www.lubian.com"
     },
+    "34qGNFx6uQv6SzjYPbYVWtjvuy5DSGugt8": {
+      "name": "Est3lar",
+      "link": "https://est3lar.io"
+    },
     "34qkc2iac6RsyxZVfyE2S5U5WcRsbg2dpK": {
       "name": "CloverPool",
       "link": "https://cloverpool.com"
+    },
+    "3554kSaWNnP3B49Xyybert7gmxq2YSnfnx": {
+      "name": "RedRock Pool",
+      "link": "https://redrock.pro/"
     },
     "35qGBQsRQb8CSUzcSWktMykeA6zm5iCEJJ": {
       "name": "Poolin",
@@ -828,6 +848,10 @@
       "name": "CloverPool",
       "link": "https://cloverpool.com"
     },
+    "bc1qreaftg3lr53nv84dnxhcvchmswevzlp9tdj2jd": {
+      "name": "SoloPool.com",
+      "link": "https://solopool.com"
+    },
     "bc1qrm09asqsxh2l7pjxjlltm53tx689dp2amzupzq": {
       "name": "CleanIncentive",
       "link": "cleanincentive.com"
@@ -982,6 +1006,10 @@
       "name": "DCExploration",
       "link": "https://dcexploration.cn"
     },
+    "/DMND/": {
+      "name": "DMND",
+      "link": "https://www.dmnd.work/"
+    },
     "/DPOOL.TOP/": {
       "name": "DPOOL",
       "link": "https://www.dpool.top"
@@ -1030,6 +1058,10 @@
       "name": "MaxiPool",
       "link": "https://maxipool.org/"
     },
+    "/Mined @ SoloPool.Com/": {
+      "name": "SoloPool.com",
+      "link": "https://solopool.com"
+    },
     "/Mined by HashBX.io/": {
       "name": "HashBX",
       "link": "https://hashbx.io"
@@ -1041,6 +1073,10 @@
     "/Mining-Dutch/": {
       "name": "Mining-Dutch",
       "link": "https://www.mining-dutch.nl/"
+    },
+    "/Neopool/": {
+      "name": "Neopool",
+      "link": "https://neopool.com/"
     },
     "/Nexious/": {
       "name": "Nexious",
@@ -1062,9 +1098,17 @@
       "name": "NiceHash",
       "link": "https://nicehash.com"
     },
+    "/Noderunners/": {
+      "name": "Noderunners",
+      "link": "https://pool.noderunners.network"
+    },
     "/NovaBlock/": {
       "name": "NovaBlock",
       "link": "https://novablock.com"
+    },
+    "/Phoenix/": {
+      "name": "Phoenix",
+      "link": "https://phoenixpool.com"
     },
     "/Rawpool.com/": {
       "name": "Rawpool",
@@ -1110,6 +1154,10 @@
       "name": "digitalBTC",
       "link": "https://digitalbtc.com"
     },
+    "/braiinssolo/": {
+      "name": "Braiins Solo",
+      "link": "https://solo.braiins.com"
+    },
     "/bravo-mining/": {
       "name": "Bravo Mining",
       "link": "https://www.bravo-mining.com"
@@ -1138,9 +1186,17 @@
       "name": "OKKONG",
       "link": "https://hash.okkong.com"
     },
+    "/letsmine.it/": {
+      "name": "LetsMine.it",
+      "link": "https://letsmine.it/"
+    },
     "/lubian.com/": {
       "name": "Lubian.com",
       "link": "https://www.lubian.com"
+    },
+    "/mined by a Solo FutureBit Apollo/": {
+      "name": "FutureBit Apollo Solo",
+      "link": "https://www.futurebit.io"
     },
     "/mined by gbminers/": {
       "name": "GBMiners",
@@ -1202,6 +1258,10 @@
       "name": "8baochi",
       "link": "https://8baochi.com"
     },
+    "2Miners": {
+      "name": "2Miners",
+      "link": "https://2miners.com"
+    },
     "50BTC": {
       "name": "50BTC",
       "link": "https://www.50btc.com"
@@ -1209,6 +1269,10 @@
     "ASICMiner": {
       "name": "ASICMiner",
       "link": "https://www.asicminer.co"
+    },
+    "Apollo": {
+      "name": "FutureBit Apollo Solo",
+      "link": "https://www.futurebit.io"
     },
     "BITFARMS": {
       "name": "Bitfarms",
@@ -1278,6 +1342,10 @@
       "name": "Eligius",
       "link": "https://eligius.st"
     },
+    "Est3lar": {
+      "name": "Est3lar",
+      "link": "https://est3lar.io"
+    },
     "F2Pool": {
       "name": "F2Pool",
       "link": "https://www.f2pool.com"
@@ -1285,6 +1353,10 @@
     "Foundry USA Pool": {
       "name": "Foundry USA",
       "link": "https://foundrydigital.com"
+    },
+    "FutureBit": {
+      "name": "FutureBit Apollo Solo",
+      "link": "https://www.futurebit.io"
     },
     "GDPool": {
       "name": "GDPool",
@@ -1329,6 +1401,10 @@
     "KuCoinPool": {
       "name": "KuCoin Pool",
       "link": "https://www.kucoin.com/mining-pool"
+    },
+    "LSoftware DMCC": {
+      "name": "LSoftware DMCC",
+      "link": ""
     },
     "Lucky pool": {
       "name": "GDPool",
@@ -1382,6 +1458,18 @@
       "name": "Ocean.xyz",
       "link": "https://ocean.xyz/"
     },
+    "Public Pool on Umbrel": {
+      "name": "Public Pool",
+      "link": "https://web.public-pool.io/"
+    },
+    "Public-Pool": {
+      "name": "Public Pool",
+      "link": "https://web.public-pool.io/"
+    },
+    "RedRock": {
+      "name": "RedRock Pool",
+      "link": "https://redrock.pro/"
+    },
     "SBI Crypto": {
       "name": "SBI Crypto",
       "link": "https://sbicrypto.com"
@@ -1429,6 +1517,10 @@
     "WhitePool": {
       "name": "WhitePool",
       "link": ""
+    },
+    "ZULUPooL": {
+      "name": "Zulupool",
+      "link": "https://beta.zulupool.com/"
     },
     "bcpool.io": {
       "name": "bcpool.io",
@@ -1525,6 +1617,14 @@
     "ozcoin": {
       "name": "OzCoin",
       "link": "https://ozcoin.net"
+    },
+    "p2p-spb.xyz": {
+      "name": "p2p-spb.xyz",
+      "link": "https://p2p-spb.xyz"
+    },
+    "parasite": {
+      "name": "Parasite",
+      "link": "https://parasite.space"
     },
     "pool.bitcoin.com": {
       "name": "Bitcoin.com",
