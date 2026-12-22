@@ -632,6 +632,10 @@
       "name": "MARA Pool",
       "link": "https://www.mara.com/"
     },
+    "33MSRYBewgM91eNgkmtuPRiBNmJ6hdG2rQ": {
+      "name": "UUID Miner (unidentified)",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/119"
+    },
     "33SAB6pzbhEGPbfY6NVgRDV7jVfspZ3A3Z": {
       "name": "Carbon Negative (unidentified)",
       "link": "https://github.com/bitcoin-data/mining-pools/issues/48"
@@ -784,6 +788,10 @@
       "name": "Foundry USA",
       "link": "https://foundrydigital.com"
     },
+    "bc1q0a5zgnc08lhw23ddy7p34kkqwvkhhwn0u0nsnc": {
+      "name": "UUID Miner (unidentified)",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/119"
+    },
     "bc1q28d6w54p3xc03a2j5ppmkua09akep9vtke20ny": {
       "name": "NiceHash",
       "link": "https://nicehash.com"
@@ -791,6 +799,10 @@
     "bc1q39dled8an7enuxtmjql3pk7ny8kzvsxhd924sl": {
       "name": "Terra Pool",
       "link": "https://terrapool.io"
+    },
+    "bc1q4k98v8y3sg8e7r3nfr0kmfufcf7mplyjq7utu6": {
+      "name": "UUID Miner (unidentified)",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/119"
     },
     "bc1q75t4wewkmf3l9qg097zvtlh05v5pdz6699kv8k": {
       "name": "Innopolis Tech",
@@ -823,6 +835,10 @@
     "bc1qvfzssz36y4gxcg9gh234rzem9k0vrdlx4kq5sg": {
       "name": "NiceHash",
       "link": "https://nicehash.com"
+    },
+    "bc1qvpstwkk28wpcrnuej0uf7af9u3lvns4epfdysh": {
+      "name": "UUID Miner (unidentified)",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/119"
     },
     "bc1qwlrsvgtn99rqp3fgaxq6f6jkgms80rnej0a8tc": {
       "name": "TogetherPool",

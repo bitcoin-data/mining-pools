@@ -1658,5 +1658,17 @@
       "Lucky pool"
     ],
     "link": "https://mempool.space/mining/pool/gdpool"
+  },
+  {
+    "id": 155,
+    "name": "UUID Miner (unidentified)",
+    "addresses": [
+      "bc1q0a5zgnc08lhw23ddy7p34kkqwvkhhwn0u0nsnc",
+      "bc1q4k98v8y3sg8e7r3nfr0kmfufcf7mplyjq7utu6",
+      "bc1qvpstwkk28wpcrnuej0uf7af9u3lvns4epfdysh",
+      "33MSRYBewgM91eNgkmtuPRiBNmJ6hdG2rQ"
+    ],
+    "tags": [],
+    "link": "https://github.com/bitcoin-data/mining-pools/issues/119"
   }
 ]
