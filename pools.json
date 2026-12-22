@@ -317,8 +317,8 @@
       "link": "https://cointerra.com"
     },
     "1Bf9sZvBHPFGVPX71WX2njhd1NXKv5y7v5": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "1BwZeHJo7b7M2op7VDfYnsmcpXsUYEcVHm": {
       "name": "BTC Nuggets",
@@ -649,8 +649,8 @@
       "link": "https://www.lubian.com"
     },
     "34qkc2iac6RsyxZVfyE2S5U5WcRsbg2dpK": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "35qGBQsRQb8CSUzcSWktMykeA6zm5iCEJJ": {
       "name": "Poolin",
@@ -661,8 +661,8 @@
       "link": "https://www.rawpool.com"
     },
     "36cWgjEtxQSFgbHTJDw5AB96ZX7fJk1URd": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "36n452uGq1x4mK7bfyZR8wgE47AnBb2pzi": {
       "name": "Poolin",
@@ -717,8 +717,8 @@
       "link": "https://www.poolin.com"
     },
     "3EhLZarJUNSfV6TWMZY1Nh5mi3FMsdHa5U": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "3G7jcEELKh38L6kaSV8K35pTqsh5bgZW2D": {
       "name": "Binance Pool",
@@ -761,8 +761,8 @@
       "link": "https://www.mara.com/"
     },
     "3NA8hsjfdgVkmmVS9moHmkZsVCoLxUkvvv": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "3P8sR3K8wAk3bom7tqpr5VrzCz9TVYNTQd": {
       "name": "CKPool",
@@ -821,8 +821,8 @@
       "link": "https://www.f2pool.com"
     },
     "bc1qjl8uwezzlech723lpnyuza0h2cdkvxvh54v3dn": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "bc1qrm09asqsxh2l7pjxjlltm53tx689dp2amzupzq": {
       "name": "CleanIncentive",
@@ -907,16 +907,16 @@
       "link": "https://www.bcmonster.com"
     },
     "/BTC.COM/": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "/BTC.TOP/": {
       "name": "BTC.TOP",
       "link": "https://btc.top"
     },
     "/BTC.com/": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "/BTCC/": {
       "name": "BTCC",
@@ -1455,8 +1455,8 @@
       "link": "https://pool.btcc.com"
     },
     "btccom": {
-      "name": "BTC.com",
-      "link": "https://pool.btc.com"
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "btcserv": {
       "name": "BTCServ",
@@ -1473,6 +1473,10 @@
     "ckpool": {
       "name": "CKPool",
       "link": "https://ckpool.org"
+    },
+    "cloverpool": {
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
     },
     "cointerra": {
       "name": "Cointerra",
