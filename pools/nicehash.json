@@ -2,7 +2,8 @@
   "id": 103,
   "name": "NiceHash",
   "addresses": [
-    "bc1qvfzssz36y4gxcg9gh234rzem9k0vrdlx4kq5sg"
+    "bc1qvfzssz36y4gxcg9gh234rzem9k0vrdlx4kq5sg",
+    "bc1q85z0lxe86pkcg2fmppfnykat2375s0pnxjx9sc"
   ],
   "tags": [
     "/NiceHashSolo",
